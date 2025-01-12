@@ -1,0 +1,7 @@
+Welcome to the Swarm-Robot- wiki!
+* Swarm robotics is an emerging field of robotics that involves the study of the behavior of large groups of simple robots working together in a coordinated manner to achieve a common goal. 
+* The term "swarm" refers to the collective behavior of the robots, which is similar to the behavior of social insects such as ants and bees. Swarm robots are typically small, simple, and inexpensive, and are designed to be able to communicate with each other and work together to accomplish complex tasks. 
+* The use of swarm robotics offers many potential advantages over traditional robotics, such as increased flexibility, scalability, and robustness. Swarm robots can be used in a wide range of applications, including search and rescue, environmental monitoring, and industrial automation. In recent years, swarm robotics has become an increasingly popular topic for research and development, and has the potential to revolutionize the field of robotics.
+* The main objective of the project is to design and implement a swarm robot system that can work together in a coordinated manner to achieve a common goal. 
+* The swarm robot system is composed of a large number of simple robots, which are designed to be able to communicate with each other and work together to accomplish complex tasks. 
+* The project aims to investigate the behavior of swarm robots, and explore the ways in which they can be used in various applications, such as search and rescue, environmental monitoring, and industrial automation.
